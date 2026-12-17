@@ -1,0 +1,4 @@
+interface:
+  display_name: "觉醒的熊Bear进化引擎"
+  short_description: "用对照实验迭代作品、流程和技能，记录失败与证据并保留可回退版本"
+  default_prompt: "用 $evolution-engine 迭代这个方案，实际验证改动，并告诉我哪些仍然不确定。"
